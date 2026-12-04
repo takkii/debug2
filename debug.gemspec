@@ -13,12 +13,12 @@ Gem::Specification.new do |spec|
   spec.email         = ["postmaster@pieceofshop@sakura.ne.jp"]
 
   spec.summary       = %q{Debugging functionality for Ruby}
-  spec.description   = %q{Debugging functionality for Ruby. This is completely rewritten debug.rb which was contained by the ancient Ruby versions.}
+  spec.description   = %q{Debugging functionality for Ruby, By derivative version.}
   spec.homepage      = "https://github.com/takkii"
-  spec.licenses      = ["Ruby", "BSD-2-Clause"]
+  spec.licenses      = ["Vim"]
   spec.required_ruby_version = ['>= 3.0']
   spec.required_rubygems_version = '~> 3.6.9' if spec.respond_to? gem_version
-  spec.metadata["changelog_uri"] = "#{spec.homepage}/releases/tag/v#{spec.version}"
+  spec.metadata["github_repo"] = "https://github.com/takkii/sheltered-girl"
 
   # Specify which files should be added to the gem when it is released.
   # The `git ls-files -z` loads the files in the RubyGem that have been added into git.
