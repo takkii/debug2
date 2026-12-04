@@ -12,3 +12,4 @@
 .ruby-version
 /debugAdapterProtocol.json
 /chromeDevToolsProtocol.json
+debug-*.gem
