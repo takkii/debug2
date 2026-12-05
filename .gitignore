@@ -1,3 +1,5 @@
+# Ignore Folder.
+/.idea/*
 /.bundle/
 /.yardoc
 /_yardoc/
@@ -6,10 +8,12 @@
 /pkg/
 /spec/reports/
 /tmp/
-*.bundle
-/Gemfile.lock
+
+# Ignore File.
 /lib/debug/debug.so
-.ruby-version
 /debugAdapterProtocol.json
 /chromeDevToolsProtocol.json
-debug-*.gem
+/Gemfile.lock
+/*.bundle
+/.ruby-version
+/debug-*.gem
