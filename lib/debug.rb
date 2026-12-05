@@ -3,7 +3,9 @@
 lib = File.expand_path('../lib', __FILE__)
 $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 
+require 'bmi'
 require 'persona'
+require_relative './debug/version'
 
 class DebugCore
   def self.run
@@ -17,8 +19,19 @@ class DebugCore
   end
 end
 
+one = ARGV[0]
+
 begin
-  DebugCore.run
+  if one.nil?
+    DebugCore.run
+  else
+    encoding_style
+    puts <<-EOF
+
+#{DEBUGGER__::VERSION}: rdbg_prelease_version
+
+    EOF
+  end
 rescue Exception => e
   puts "#{e.backtrace}"
   Persona.new.gun
