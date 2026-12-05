@@ -18,6 +18,9 @@ Gem::Specification.new do |spec|
   spec.licenses      = ["Vim"]
   spec.required_ruby_version = ['>= 3.0']
   spec.required_rubygems_version = '~> 3.6.9' if spec.respond_to? gem_version
+  spec.extra_rdoc_files = [
+    "LICENSE.txt",
+  ]
   spec.metadata["github_repo"] = "https://github.com/takkii/debug"
 
   # Specify which files should be added to the gem when it is released.
