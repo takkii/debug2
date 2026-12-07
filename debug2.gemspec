@@ -6,7 +6,7 @@ $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 require_relative 'lib/debug/version'
 require 'grouse'
 
-Gem::sification.new do |s|
+Gem::Specification.new do |s|
   s.name          = "debug"
   s.version       = DEBUGGER__::VERSION
   s.authors       = ["Takayuki Kamiyama"]
