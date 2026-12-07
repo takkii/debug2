@@ -7,13 +7,16 @@ require_relative 'lib/debug/version'
 require 'grouse'
 
 Gem::Specification.new do |s|
-  s.name          = "debug2"
+  # s.name          = "debug2"
+  # rubygems.rb:265:in 'Gem.find_spec_for_exe':
+  # can't find gem debug (>= 0.a) with executable rdbg (Gem::GemNotFoundException)
+  s.name          = "debug"
   s.version       = DEBUGGER__::VERSION
   s.authors       = ["Takayuki Kamiyama"]
   s.email         = ["postmaster@pieceofshop@sakura.ne.jp"]
 
-  s.summary       = %q{Debugging functionality for Ruby}
-  s.description   = %q{Debugging functionality for Ruby, By derivative version.}
+  s.summary       = %q{Debugging functionality for rdbg/nvim-dap}
+  s.description   = %q{Debugging functionality for rdbg/nvim-dap, Derivative Version.}
   s.homepage      = "https://github.com/takkii"
   s.licenses      = ["Vim"]
   s.required_ruby_version = ['>= 3.0']
