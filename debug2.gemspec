@@ -7,7 +7,7 @@ require_relative 'lib/debug/version'
 require 'grouse'
 
 Gem::Specification.new do |s|
-  s.name          = "debug"
+  s.name          = "debug2"
   s.version       = DEBUGGER__::VERSION
   s.authors       = ["Takayuki Kamiyama"]
   s.email         = ["postmaster@pieceofshop@sakura.ne.jp"]
