@@ -12,6 +12,7 @@ require 'persona'
 require_relative '../lib/debug/config'
 config = DEBUGGER__::Config::parse_argv(ARGV)
 
+# Class/Module/Method impossible
 begin
   encoding_style
   # mode is not an actual configuration option
@@ -63,11 +64,10 @@ begin
   else
     raise # assert
   end
-
 rescue Exception => e
   puts "#{e.backtrace}"
   Persona.new.gun
-  tanraku_exit
+  tanraku_execute
 ensure
   GC.auto_compact
 end
