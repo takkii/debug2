@@ -13,7 +13,7 @@ Gem::Specification.new do |s|
   s.name          = "debug"
   s.version       = DEBUGGER__::VERSION
   s.authors       = ["Takayuki Kamiyama"]
-  s.email         = ["postmaster@pieceofshop@sakura.ne.jp"]
+  s.email         = ["postmaster@pieceofshop.sakura.ne.jp"]
 
   s.summary       = %q{Debugging functionality for rdbg/nvim-dap.}
   s.description   = %q{Debugging functionality for rdbg/nvim-dap, Derivative Version.}
