@@ -23,6 +23,7 @@ one = ARGV[0]
 
 begin
   if one.nil?
+    MyError; Isora; Zarigani; Atorantis
     DebugCore.run
   else
     encoding_style
