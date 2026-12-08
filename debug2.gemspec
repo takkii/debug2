@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
   s.authors       = ["Takayuki Kamiyama"]
   s.email         = ["postmaster@pieceofshop@sakura.ne.jp"]
 
-  s.summary       = %q{Debugging functionality for rdbg/nvim-dap}
+  s.summary       = %q{Debugging functionality for rdbg/nvim-dap.}
   s.description   = %q{Debugging functionality for rdbg/nvim-dap, Derivative Version.}
   s.homepage      = "https://github.com/takkii"
   s.licenses      = ["Vim"]
@@ -24,7 +24,7 @@ Gem::Specification.new do |s|
   s.extra_rdoc_files = [
     "LICENSE.txt",
   ]
-  s.metadata["github_repo"] = "https://github.com/takkii/debug"
+  s.metadata["github_repo"] = "https://github.com/takkii/debug2"
   s.files = `git ls-files -z`.split("\x0").reject { |f| f.match(%r{^(mini_test|mini_unit)/}) }
   s.executables = s.files.grep(%r{^bin/}) { |f| File.basename(f) }
   s.require_paths = ["lib"]
