@@ -13,3 +13,7 @@ gem 'test-unit-launchable'
 gem 'irb', '~> 1.10'
 gem 'reline', '>= 0.3.8'
 gem 'sheltered-girl'
+
+# source "https://rubygems.pkg.github.com/takkii" do
+#   gem "debug", "2.0.1"
+# end
