@@ -11,7 +11,7 @@ module DEBUGGER__
 
   # extend FrameInfo with debug.so
   begin
-    require_relative 'debug.so'
+    require 'debug.so'
   rescue LoadError
     require 'debug/debug.so'
   end
